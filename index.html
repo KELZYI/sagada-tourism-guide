@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sagada Mountain Province — Tourism Guide</title>
+<meta name="description" content="A student tourism guide to Ganduyan (Sagada), Mountain Province — heritage, landmarks, gallery, travel resources and references." />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --pine: #1B3022;
+    --pine-light: #2f5d43;
+    --moss: #6b8f71;
+    --sand: #e9e2d0;
+    --stone: #F7F8F6;
+    --ink: #2C3531;
+    --accent: #D4A373;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    background: var(--stone);
+    line-height: 1.6;
+  }
+  h1, h2, h3, h4, .brand { font-family: "Playfair Display", Georgia, serif; }
+  a { color: var(--pine-light); }
+  img { max-width: 100%; display: block; }
+
+  /* Nav */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(27, 48, 34, 0.97);
+    backdrop-filter: blur(8px);
+  }
+  nav {
+    max-width: 1100px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0.75rem 1.25rem; flex-wrap: wrap; gap: 0.5rem;
+  }
+  nav .brand { color: #fff; font-weight: 700; letter-spacing: 0.04em; text-decoration: none; font-size: 1.05rem; }
+  nav .brand span { color: var(--accent); }
+  nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem; }
+  nav ul a {
+    color: #d7e3d9; text-decoration: none; font-size: 0.9rem;
+    padding: 0.4rem 0.65rem; border-radius: 6px; transition: background 0.2s;
+  }
+  nav ul a:hover { background: var(--pine-light); color: #fff; }
+  .menu-toggle { display: none; background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer; }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    color: #fff;
+    padding: 7rem 1.25rem 5.5rem;
+    text-align: center;
+    background: var(--pine) url('assets/hero-sagada.jpg') center center / cover no-repeat;
+  }
+  .hero::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(27,48,34,0.65), rgba(27,48,34,0.88));
+  }
+  .hero > * { position: relative; z-index: 1; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin-bottom: 1rem; }
+  .hero p { max-width: 720px; margin: 0 auto 1.5rem; font-size: 1.05rem; color: #e3ecdf; }
+  .btn {
+    display: inline-block; padding: 0.7rem 1.4rem; border-radius: 8px;
+    background: var(--accent); color: #1B3022; text-decoration: none;
+    font-weight: 600; font-size: 0.92rem; transition: transform 0.2s, background 0.2s;
+  }
+  .btn:hover { transform: translateY(-2px); background: #e6bb8f; }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.6); }
+  .btn-outline:hover { background: rgba(255,255,255,0.15); }
+
+  /* Stats */
+  .stats {
+    max-width: 1000px; margin: -2.5rem auto 0; padding: 0 1.25rem;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem;
+    position: relative; z-index: 2;
+  }
+  .card {
+    background: #fff; border-radius: 14px; padding: 1.4rem;
+    box-shadow: 0 8px 24px rgba(28, 36, 30, 0.12);
+    border-top: 4px solid var(--accent);
+  }
+  .card h3 { font-family: "Plus Jakarta Sans", sans-serif; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--moss); margin-bottom: 0.4rem; }
+  .card p { font-size: 1.05rem; color: var(--pine); font-weight: 600; }
+
+  /* Sections */
+  section { max-width: 1000px; margin: 0 auto; padding: 4rem 1.25rem; }
+  section h2 { font-size: clamp(1.5rem, 3.5vw, 2.1rem); color: var(--pine); margin-bottom: 0.4rem; }
+  section .lead { color: #55657a; margin-bottom: 2rem; max-width: 760px; }
+  .divider { width: 60px; height: 5px; background: var(--accent); border-radius: 3px; margin-bottom: 1.5rem; }
+
+  .grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .tile {
+    background: #fff; border-radius: 14px; overflow: hidden;
+    box-shadow: 0 4px 14px rgba(28, 36, 30, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .tile:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(28, 36, 30, 0.16); }
+  .tile img { width: 100%; height: 170px; object-fit: cover; }
+  .tile .thumb {
+    height: 160px;
+    background: linear-gradient(135deg, var(--pine-light), var(--moss));
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 0.9rem; letter-spacing: 0.05em; text-align: center;
+  }
+  .tile .body { padding: 1.1rem; }
+  .tile h4 { color: var(--pine); margin-bottom: 0.35rem; }
+  .tile p { font-size: 0.92rem; color: #556; }
+
+  /* Gallery */
+  .gallery-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .gallery-item { border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 4px 14px rgba(28,36,30,0.08); }
+  .gallery-item img { width: 100%; height: 200px; object-fit: cover; }
+  .gallery-item figcaption { padding: 0.7rem 0.9rem; font-size: 0.85rem; color: #556; }
+  .video-wrap {
+    margin-top: 1.5rem; border-radius: 14px; overflow: hidden;
+    box-shadow: 0 8px 24px rgba(28,36,30,0.12); background: #000;
+  }
+  .video-wrap iframe { width: 100%; height: 420px; border: 0; display: block; }
+
+  /* Lists / links */
+  ul.clean { list-style: none; display: grid; gap: 0.75rem; }
+  ul.clean li { background: #fff; border-radius: 10px; padding: 0.9rem 1.1rem; box-shadow: 0 2px 8px rgba(28,36,30,0.06); }
+  ul.clean li a { font-weight: 600; text-decoration: none; }
+  ul.clean li a:hover { text-decoration: underline; }
+
+  /* Contact */
+  .contact-block { background: #fff; border-radius: 14px; padding: 2rem; box-shadow: 0 4px 14px rgba(28,36,30,0.08); }
+  .contact-block p { margin-bottom: 0.5rem; }
+  .contact-block a { font-weight: 600; }
+
+  /* Footer */
+  footer {
+    background: var(--pine); color: #c9d6c9; text-align: center;
+    padding: 2.5rem 1.25rem; font-size: 0.88rem;
+  }
+  footer a { color: #e3ecdf; }
+  footer a:hover { color: var(--accent); }
+  .back-top {
+    display: inline-block; margin-top: 1rem; padding: 0.5rem 1rem;
+    border: 1px solid rgba(255,255,255,0.3); border-radius: 8px;
+    color: #e3ecdf; text-decoration: none; font-size: 0.85rem;
+  }
+  .back-top:hover { background: rgba(255,255,255,0.1); }
+
+  @media (max-width: 760px) {
+    .menu-toggle { display: block; }
+    nav ul { display: none; width: 100%; flex-direction: column; }
+    nav ul.open { display: flex; }
+    .video-wrap iframe { height: 260px; }
+    section { padding: 3rem 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#home" class="brand">SAGADA <span>• MOUNTAIN PROVINCE</span></a>
+    <ul id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#main">Main Content</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#resources">Resources</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+      <li><a href="#reference">References</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+  </nav>
+</header>
+
+<!-- ========== HOME ========== -->
+<div class="hero" id="home">
+  <h1>Discover Sagada Mountain Province</h1>
+  <p>Welcome to the Sagada Province Tourism Guide — tucked 1,500 meters high in the Cordillera Central mountains of northern Luzon. Sagada offers cool pine-scented air, dramatic limestone caves, sacred cliffs, and living Igorot heritage.</p>
+  <a href="#main" class="btn">Explore Sagada</a>
+  <a href="https://tourism.sagada.gov.ph" target="_blank" rel="noopener" class="btn btn-outline">Official Tourism Site</a>
+</div>
+
+<div class="stats">
+  <div class="card"><h3>Elevation &amp; Weather</h3><p>1,500 m high &bull; Cool all year (12 &deg;C&ndash;22 &deg;C)</p></div>
+  <div class="card"><h3>Best Time to Visit</h3><p>November &ndash; May &bull; Dry season for caves, trails &amp; sunrise</p></div>
+  <div class="card"><h3>Main Language</h3><p>Kankanaey &bull; Ilocano &bull; Tagalog &bull; English</p></div>
+</div>
+
+<!-- ========== ABOUT US ========== -->
+<section id="about">
+  <div class="divider"></div>
+  <h2>About Us</h2>
+  <p class="lead">We are the Cordillera Heritage Project Group, a student project team creating a tourism guide that celebrates the natural beauty and cultural heritage of Sagada, Mountain Province.</p>
+  <div class="grid">
+    <div class="tile"><div class="body"><h4>Our Mission</h4><p>To promote responsible, culturally respectful travel to Sagada while sharing its landscapes and living traditions.</p></div></div>
+    <div class="tile"><div class="body"><h4>Our Vision</h4><p>A guide that inspires visitors to explore deeply and tread lightly, honoring the Igorot communities of the Cordillera.</p></div></div>
+    <div class="tile"><div class="body"><h4>Our Group</h4><p>A collaborative team of researchers, writers, and designers passionate about Northern Luzon heritage.</p></div></div>
+  </div>
+</section>
+
+<!-- ========== MAIN CONTENT ========== -->
+<section id="main">
+  <div class="divider"></div>
+  <h2>Explore Destinations</h2>
+  <p class="lead">Signature spots around Sagada — from hanging coffins and limestone caves to sunrise ridges and rice terraces.</p>
+  <div class="grid">
+    <div class="tile"><img src="assets/hanging-coffins.jpg" alt="Hanging Coffins of Sagada" loading="lazy" /><div class="body"><h4>Echo Valley &amp; Hanging Coffins</h4><p>Ancient burial cliffs where coffins rest on limestone ledges overlooking the valley.</p></div></div>
+    <div class="tile"><img src="assets/sumaguing-cave.jpg" alt="Inside Sumaguing Cave, Sagada" loading="lazy" /><div class="body"><h4>Sumaguing Cave</h4><p>Known as the &ldquo;Big Cave,&rdquo; famed for cool waters, dramatic rock formations, and guided spelunking.</p></div></div>
+    <div class="tile"><img src="assets/hero-sagada.jpg" alt="Kiltepan sunrise, Sagada" loading="lazy" /><div class="body"><h4>Kiltepan Peak</h4><p>Sunrise viewpoint above a sea of clouds over the rice terraces of Sagada.</p></div></div>
+    <div class="tile"><img src="assets/bomod-ok-falls.jpg" alt="Bomod-ok Falls, Sagada" loading="lazy" /><div class="body"><h4>Bomod-ok Falls</h4><p>A 200-foot waterfall reached by a trek through upland village trails and rice paddies.</p></div></div>
+    <div class="tile"><img src="assets/rice-terraces.jpg" alt="Kapay-aw Rice Terraces, Sagada" loading="lazy" /><div class="body"><h4>Rice Terraces</h4><p>Centuries-old terraces carved into the mountains by generations of Cordilleran farmers.</p></div></div>
+    <div class="tile"><img src="assets/st-mary-church.jpg" alt="St. Mary the Virgin Church, Sagada" loading="lazy" /><div class="body"><h4>St. Mary the Virgin Church</h4><p>Episcopal church established in 1904, center of Sagada's Anglican mission heritage.</p></div></div>
+  </div>
+</section>
+
+<!-- ========== GALLERY ========== -->
+<section id="gallery">
+  <div class="divider"></div>
+  <h2>Gallery</h2>
+  <p class="lead">Real photographs of Sagada's landscapes, heritage sites, and living culture, sourced from Wikimedia Commons.</p>
+  <div class="gallery-grid">
+    <figure class="gallery-item"><img src="assets/hero-sagada.jpg" alt="Kiltepan sea of clouds" loading="lazy" /><figcaption>Kiltepan sunrise over the sea of clouds</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/hanging-coffins.jpg" alt="Hanging coffins" loading="lazy" /><figcaption>Igorot hanging coffins, Echo Valley</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/sumaguing-cave.jpg" alt="Sumaguing Cave" loading="lazy" /><figcaption>Inside Sumaguing Cave</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/bomod-ok-falls.jpg" alt="Bomod-ok Falls" loading="lazy" /><figcaption>Bomod-ok Falls, the Big Falls</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/rice-terraces.jpg" alt="Kapay-aw rice terraces" loading="lazy" /><figcaption>Kapay-aw rice terraces</figcaption></figure>
+    <figure class="gallery-item"><img src="assets/st-mary-church.jpg" alt="St Mary the Virgin Church" loading="lazy" /><figcaption>St. Mary the Virgin Church, 1904</figcaption></figure>
+  </div>
+
+  <h3 style="margin-top:2.5rem;color:var(--pine);">Watch: Sagada Mountain Province</h3>
+  <p class="lead">A cinematic drone view of Sagada's rolling mountains, sea of clouds, forests and valleys.</p>
+  <div class="video-wrap">
+    <iframe src="https://www.youtube-nocookie.com/embed/g7FMj8-qhoE" title="Sagada Mountain Province drone film" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+  </div>
+</section>
+
+<!-- ========== RESOURCES / SERVICES ========== -->
+<section id="resources">
+  <div class="divider"></div>
+  <h2>Travel Resources</h2>
+  <p class="lead">Practical tips and official links to plan a safe and respectful trip to Sagada.</p>
+  <div class="grid">
+    <div class="tile"><div class="body"><h4>Getting There</h4><p>Buses from Manila and Baguio via Bontoc; the final stretch climbs into the Cordillera highlands.</p></div></div>
+    <div class="tile"><div class="body"><h4>What to Bring</h4><p>Warm clothing, sturdy footwear, rain gear, and cash — ATMs are limited.</p></div></div>
+    <div class="tile"><div class="body"><h4>Responsible Travel</h4><p>Respect sacred sites, hire accredited local guides, and follow community guidelines.</p></div></div>
+  </div>
+  <ul class="clean" style="margin-top:1.5rem;">
+    <li><a href="https://tourism.sagada.gov.ph" target="_blank" rel="noopener">Municipality of Sagada Tourism Office &rarr;</a></li>
+    <li><a href="https://www.youtube.com/watch?v=g7FMj8-qhoE" target="_blank" rel="noopener">Sagada drone travel film on YouTube &rarr;</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/Category:Sagada" target="_blank" rel="noopener">Sagada photos on Wikimedia Commons &rarr;</a></li>
+  </ul>
+</section>
+
+<!-- ========== CONTACT US ========== -->
+<section id="contact">
+  <div class="divider"></div>
+  <h2>Contact Us</h2>
+  <p class="lead">Questions about the project or our Sagada travel guide? Get in touch.</p>
+  <div class="contact-block">
+    <p><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a></p>
+    <p><strong>Location:</strong> Sagada, Mountain Province, Philippines</p>
+    <p><strong>Project:</strong> Cordillera Heritage Project Group</p>
+    <p style="margin-top:1rem;"><a href="https://tourism.sagada.gov.ph" target="_blank" rel="noopener" class="btn">Visit Official Tourism Site</a></p>
+  </div>
+</section>
+
+<!-- ========== REFERENCES ========== -->
+<section id="reference">
+  <div class="divider"></div>
+  <h2>References</h2>
+  <p class="lead">Sources used for this tourism guide. All photographs are from Wikimedia Commons under CC BY-SA licenses.</p>
+  <ul class="clean">
+    <li><a href="https://tourism.sagada.gov.ph" target="_blank" rel="noopener">Municipal Government of Sagada — Tourism Office</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Sunrise_at_the_Kiltepan_Viewpoint.jpg" target="_blank" rel="noopener">Hero: Sunrise at the Kiltepan Viewpoint by Athena Lei Bada (CC BY-SA 4.0)</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Hanging_Coffins_of_Sagada_Mountain_Province.jpg" target="_blank" rel="noopener">Hanging Coffins by PaintedCarpet (CC BY-SA 3.0)</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Sumaguing_Cave_(South_Road,_Sagada,_Mountain_Province;_12-01-2022).jpg" target="_blank" rel="noopener">Sumaguing Cave by Patrickroque01 (CC BY-SA 4.0)</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Bomod-ok_Falls_in_Sagada.jpg" target="_blank" rel="noopener">Bomod-ok Falls by Mmlibranda (CC BY-SA 4.0)</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Kapay-Aw_Rice_Terraces_(Sagada,_Mountain_Province;_12-01-2022).jpg" target="_blank" rel="noopener">Kapay-Aw Rice Terraces by Patrickroque01 (CC BY-SA 4.0)</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Church_of_St._Mary_the_Virgin,_Sagada.JPG" target="_blank" rel="noopener">St. Mary the Virgin Church by Marksy (CC BY-SA 3.0)</a></li>
+    <li>Department of Tourism — Cordillera Region; local guides and community oral histories</li>
+  </ul>
+</section>
+
+<footer>
+  &copy; 2026 Cordillera Heritage Project Group &bull; Sagada Province Tourism Guide
+  <br /><a href="#home" class="back-top">Back to top</a>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+</script>
+
+</body>
+</html>
