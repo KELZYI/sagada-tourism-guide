@@ -114,6 +114,17 @@
   .tile h4 { color: var(--pine); margin-bottom: 0.35rem; }
   .tile p { font-size: 0.92rem; color: #556; }
 
+  /* Team */
+  .team-section { background: var(--pine); color: #fff; text-align: center; padding: 2.5rem; border-radius: 14px; box-shadow: 0 8px 24px rgba(28,36,30,0.12); }
+  .team-section h2 { color: #fff; }
+  .team-section .lead { color: #d7e3d9; }
+  .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 1rem; margin-top: 1.5rem; }
+  .team-member { padding: 0.75rem; }
+  .team-member .name { font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 1.25rem; color: #fff; line-height: 1.3; }
+  .team-member .role { display: block; margin-top: 0.4rem; font-size: 0.92rem; color: #d7e3d9; }
+  .team-divider { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,0.22); margin: 0.25rem 0; }
+  @media (max-width: 760px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
+
   /* Gallery */
   .gallery-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
   .gallery-item { border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 4px 14px rgba(28,36,30,0.08); }
@@ -167,6 +178,7 @@
     <ul id="navLinks">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About Us</a></li>
+      <li><a href="#team">Team</a></li>
       <li><a href="#main">Main Content</a></li>
       <li><a href="#gallery">Gallery</a></li>
       <li><a href="#resources">Resources</a></li>
@@ -200,6 +212,23 @@
     <div class="tile"><div class="body"><h4>Our Mission</h4><p>To promote responsible, culturally respectful travel to Sagada while sharing its landscapes and living traditions.</p></div></div>
     <div class="tile"><div class="body"><h4>Our Vision</h4><p>A guide that inspires visitors to explore deeply and tread lightly, honoring the Igorot communities of the Cordillera.</p></div></div>
     <div class="tile"><div class="body"><h4>Our Group</h4><p>A collaborative team of researchers, writers, and designers passionate about Northern Luzon heritage.</p></div></div>
+  </div>
+</section>
+
+<!-- ========== TEAM ========== -->
+<section id="team">
+  <div class="team-section">
+    <div class="divider" style="margin-left:auto;margin-right:auto;"></div>
+    <h2>Meet the Team</h2>
+    <p class="lead">The Cordillera Heritage Project Group — the students behind this Sagada tourism guide.</p>
+    <div class="team-grid">
+      <div class="team-member"><span class="name">Kristine Gabriel Orpilla</span><span class="role">Project Leader</span></div>
+      <div class="team-member"><span class="name">Alvin Campillo</span><span class="role">Content Researcher</span></div>
+      <div class="team-member"><span class="name">Zyra Eusebio</span><span class="role">Website Designer</span></div>
+      <div class="team-divider"></div>
+      <div class="team-member"><span class="name">Vincent John Yodico</span><span class="role">Website Developer</span></div>
+      <div class="team-member"><span class="name">Jazmine Abellar</span><span class="role">Quality Checker</span></div>
+    </div>
   </div>
 </section>
 
